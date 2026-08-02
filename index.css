@@ -1,0 +1,104 @@
+.img-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 100px;
+    margin-top: 20px;
+}
+
+button {
+    color: white;
+    border-style: none;
+    border-radius: 50px;
+    background: linear-gradient(#7209b7, #f72585);
+    cursor: pointer;
+}
+
+button:hover {
+    color: white;
+    background: linear-gradient(#ff758f, #ffb199);
+}
+
+.hello_kitty,
+.richboyz,
+.Heart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.richboyz {
+    margin-bottom: 10px;
+    font-size: 18px;
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
+
+.richboyz:hover {
+    color: red;
+}
+
+.richboyz button {
+    font-size: 10px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(#ff758f, #ffb199);
+    color: white;
+    transform: scale(1.5);
+    box-shadow: 
+        0 0 15px red,
+        0 0 30px red,
+        0 0 45px red;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px; /* pagitan ng buttons */
+    margin-bottom: 10px;
+}
+
+.choices a {
+    text-decoration: none;
+}
+.letter {
+
+    width:70%;
+    margin:auto;
+    text-align:center;
+
+    font-size:25px;
+    font-style:italic;
+
+    background:rgba(255,255,255,0.3);
+    padding:30px;
+
+    border-radius:30px;
+
+    animation:fade 2s;
+
+}
+
+
+@keyframes fade {
+
+    from {
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
